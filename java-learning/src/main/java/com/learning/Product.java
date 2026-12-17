@@ -53,9 +53,12 @@ public class Product {
     }
 
     public void setPrice(double price) {
-        if (price < 0 || Double.isNaN(price)) {
-            throw new IllegalArgumentException("price 不能小于 0，当前值：" + price);
+        if (price < 0 || !Double.isFinite(price)) {
+            throw new IllegalArgumentException(
+                    "price 必须是大于或等于 0 的有限数值，当前值：" + price
+            );
         }
+
         this.price = price;
     }
 
