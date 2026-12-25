@@ -1,5 +1,7 @@
 package com.learning;
 
+import java.math.BigDecimal;
+
 /**
  * 微信支付：继承 Payment，并具备退款能力。
  */
@@ -10,7 +12,7 @@ public class WeChatPayment extends Payment implements Refundable {
     }
 
     @Override
-    public void pay(double amount) {
+    public void pay(BigDecimal amount) {
         if (!Payable.isValidAmount(amount)) {
             throw new IllegalArgumentException("支付金额不合法");
         }
@@ -19,7 +21,7 @@ public class WeChatPayment extends Payment implements Refundable {
     }
 
     @Override
-    public void refund(double amount) {
+    public void refund(BigDecimal amount) {
         if (!Payable.isValidAmount(amount)) {
             throw new IllegalArgumentException("退款金额不合法");
         }
