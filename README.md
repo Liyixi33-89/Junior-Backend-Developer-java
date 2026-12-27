@@ -36,6 +36,9 @@
 │   └── README.md
 ├── 07-测试与工程化/
 │   └── README.md
+├── java-learning/          # Maven 练习工程（Java 17），阶段练习代码都在这里
+│   ├── pom.xml
+│   └── src/main/java/com/learning/
 ├── project/
 │   ├── README.md
 │   ├── requirements/
@@ -46,6 +49,13 @@
     ├── task-template.md
     └── review-template.md
 ```
+
+## 当前进度（2026-12-27）
+
+- 阶段 00 环境与开发工具：已完成，`java-learning/` 为可构建的 Maven 项目（Java 17）。
+- 阶段 01 Java 语法与面向对象、阶段 02 集合部分：练习已覆盖主要主题（面向对象、常用 API、List/HashSet、equals/hashCode、控制台用户管理），尚未验收。
+- 阶段 02 的异常与文件 IO、阶段 03 以后：未开始。
+- 详细状态、证据与待解决问题见 `progress.md`。
 
 ## 完成标准
 
