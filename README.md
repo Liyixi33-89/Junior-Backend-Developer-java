@@ -43,6 +43,9 @@
 ├── java-learning/          # Maven 练习工程（Java 17），阶段练习代码都在这里
 │   ├── pom.xml
 │   └── src/main/java/com/learning/
+│       ├── domain/         # 共享模型与业务对象（model / payment）
+│       ├── presentation/   # 控制台入口与用户管理程序
+│       └── practice/       # 按知识领域划分的独立练习（basic / oop / api / collection）
 ├── project/
 │   ├── README.md
 │   ├── requirements/
@@ -53,6 +56,30 @@
     ├── task-template.md
     └── review-template.md
 ```
+
+## 代码组织约定
+
+`java-learning/src/main/java/com/learning/` 按职责分包，不要再往根包平铺文件：
+
+| 包 | 职责 |
+|---|---|
+| `domain.model` | 共享业务模型（`User`、`Product`、`ElectronicProduct`） |
+| `domain.payment` | 支付领域接口与实现（`Payable`、`Refundable`、`Payment`、`AliPayment`、`WeChatPayment`） |
+| `presentation` | 可运行的控制台入口与用户管理程序 |
+| `practice.basic` | 语法基础练习 |
+| `practice.oop` | 面向对象练习 |
+| `practice.api` | 常用 API 练习 |
+| `practice.collection.{list,set,map}` | 集合练习，按 List / Set / Map 分开 |
+
+运行单个练习（编译后直接用类名指定入口）：
+
+```powershell
+cd java-learning
+mvn -q compile
+java -cp target/classes com.learning.presentation.Main
+```
+
+其他练习同理，例如 `java -cp target/classes com.learning.practice.collection.map.HashMapUserPractice`。
 
 ## 编号约定
 

@@ -29,14 +29,14 @@
 ### 2026-12-29
 - 阶段/主题：02｜集合（HashMap）
 - 完成内容：HashMap 用户增删改查与三种遍历（提交 `4698b94`）；HashMap 自定义对象 Key（提交 `ff19df3`）
-- 证据：`java-learning/src/main/java/com/learning/HashMapUserPractice.java`、`HashMapIterationPractice.java`、`HashMapObjectKeyPractice.java`
+- 证据：`java-learning/src/main/java/com/learning/practice/collection/map/HashMapUserPractice.java`、`HashMapIterationPractice.java`、`HashMapObjectKeyPractice.java`
 - 遇到的问题：暂无记录
 - 下一步：HashMap 底层结构；异常处理与文件 IO
 
 ### 2026-12-27
 - 阶段/主题：02｜集合（HashSet 去重与 equals/hashCode）
 - 完成内容：HashSet 对象去重练习；User 按 id 重写 equals/hashCode（提交 `ce584a7`）
-- 证据：`java-learning/src/main/java/com/learning/HashSetObjectPractice.java`、`HashSetUserPractice.java`、`User.java`
+- 证据：`java-learning/src/main/java/com/learning/practice/collection/set/HashSetObjectPractice.java`、`HashSetUserPractice.java`、`domain/model/User.java`
 - 遇到的问题：暂无记录
 - 下一步：异常处理与文件 IO 练习；将用户管理升级为文件持久化版本；为阶段 01、02 补验收（独立编码 + 基础测试）
 
@@ -45,6 +45,6 @@
 - [ ] 阶段 01、02 尚未验收：缺独立编码验收与测试证据，`src/test` 为空
 - [ ] 异常处理与文件 IO 尚无练习，阶段 02 的文件持久化里程碑未达成
 - [x] 阶段目录已按 `learning-roadmap.md` 统一为 `00-环境与开发工具` — `08-缓存与中间件`，章节 README 标题、验收口径与里程碑引用已对齐
-- [ ] 34 个 Java 源文件全部平铺在 `com.learning` 包，无子包分层；后续按 `app` / `domain` / `practice` 拆分
+- [x] 34 个 Java 源文件已拆分到子包：`domain.model` / `domain.payment` / `presentation` / `practice.{basic,oop,api,collection.{list,set,map}}`
 - [ ] `Main.java` 仅作环境验证，与各练习类的 `main()` 并存，定位待明确
 - [ ] `User.id` 为可变字段，作为 HashMap Key 时修改 id 会导致查找失败；后续需改为不可变或引入不可变 ID 类型
