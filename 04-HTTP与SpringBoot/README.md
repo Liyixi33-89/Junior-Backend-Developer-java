@@ -1,4 +1,4 @@
-# 04｜Web 与 Spring 基础
+# 04｜HTTP 与 Spring Boot
 
 ## 必学
 - HTTP 请求/响应、方法、状态码、Header、Body
@@ -13,3 +13,6 @@
 
 ## 实践验收
 将控制台功能改造成 HTTP API，能用 API 工具完成请求，并返回结构清晰的成功和错误响应。
+
+## 关联里程碑
+M4（v0.5）：Spring Boot REST API → 见 `project/milestones/里程碑.md`

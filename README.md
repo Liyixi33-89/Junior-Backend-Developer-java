@@ -22,19 +22,23 @@
 ├── learning-rules.md
 ├── progress.md
 ├── glossary.md
-├── 01-Java基础/
+├── 00-环境与开发工具/          # 对应路线阶段 00
 │   └── README.md
-├── 02-开发工具与工程基础/
+├── 01-Java语法与面向对象/       # 对应路线阶段 01
 │   └── README.md
-├── 03-数据库基础/
+├── 02-集合异常与IO/            # 对应路线阶段 02
 │   └── README.md
-├── 04-Web与Spring基础/
+├── 03-MySQL与JDBC/            # 对应路线阶段 03
 │   └── README.md
-├── 05-业务开发与安全基础/
+├── 04-HTTP与SpringBoot/       # 对应路线阶段 04
 │   └── README.md
-├── 06-缓存与中间件入门/
+├── 05-MyBatis与后台业务/       # 对应路线阶段 05
 │   └── README.md
-├── 07-测试与工程化/
+├── 06-登录权限与安全/          # 对应路线阶段 06
+│   └── README.md
+├── 07-测试与工程化交付/         # 对应路线阶段 07
+│   └── README.md
+├── 08-缓存与中间件/            # 对应路线阶段 08（选修）
 │   └── README.md
 ├── java-learning/          # Maven 练习工程（Java 17），阶段练习代码都在这里
 │   ├── pom.xml
@@ -49,6 +53,12 @@
     ├── task-template.md
     └── review-template.md
 ```
+
+## 编号约定
+
+- 阶段编号以 `learning-roadmap.md` 为唯一标准：`00`—`08` 对应九个阶段目录。
+- 每个阶段目录只放该阶段内容；章节 README 标题、验收口径与里程碑引用须与路线一致。
+- `project/milestones/里程碑.md` 中的 `M0`—`M8` 与阶段 `00`—`08` 一一对应。
 
 ## 当前进度（2026-12-29）
 

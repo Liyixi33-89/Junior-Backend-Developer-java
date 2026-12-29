@@ -1,4 +1,4 @@
-# 02｜开发工具与工程基础
+# 00｜环境与开发工具
 
 ## 必学
 - JDK 安装与版本检查
@@ -13,3 +13,10 @@
 
 ## 实践验收
 创建一个 Maven 项目，能编译、运行、调试，并使用 Git 保存清晰的提交历史。
+
+## 关联里程碑
+M0（v0.1）：Maven 项目骨架、Git 仓库 → 见 `project/milestones/里程碑.md`
+
+## 验收证据
+- `java-learning/pom.xml`（Java 17 + JUnit 5 依赖已配置）
+- Git 提交历史（已推送 GitHub）
