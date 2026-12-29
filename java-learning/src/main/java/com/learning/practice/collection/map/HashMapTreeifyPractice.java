@@ -63,14 +63,19 @@ public class HashMapTreeifyPractice {
          * 也就是说，TREEIFY_THRESHOLD = 8 表示"桶内节点数达到 8 时开始考虑树化"，
          * 而触发判断发生在往这个已有 8 个节点的桶里再插入第 9 个节点的时候。
          *
-         * 注意：调用 treeifyBin() 只是"树化判断"，真正树化还要满足
-         * tab.length >= MIN_TREEIFY_CAPACITY(64)：
-         *   - 本例初始容量设为 64，且 10 远小于扩容阈值 64*0.75 = 48，
-         *     所以不会扩容，容量满足 64，于是桶内链表真的转成红黑树（TreeNode）。
-         *   - 若容量仍是默认的 16，treeifyBin() 会选择 resize() 扩容而不树化。
+         * 要区分两个不同的概念：
+         *   (1) treeifyBin() 被调用 = 进入树化判断（binCount >= 7 时触发）；
+         *   (2) treeifyBin() 执行树化 = 真正把桶内链表转换成红黑树 TreeNode，
+         *       前提是 tab.length >= MIN_TREEIFY_CAPACITY(64)；
+         *       若容量不足 64，treeifyBin() 只会调用 resize() 扩容，不树化。
          *
-         * 可以用反射查看 table[1] 的节点类型来验证：插入 8 个时是 HashMap.Node，
-         * 插入第 9 个之后变成 HashMap.TreeNode。
+         * 本例初始容量设为 64，且 10 远小于扩容阈值 64 * 0.75 = 48，
+         * 不会触发整体扩容，容量条件满足，因此第 9 个节点插入时
+         * 不仅进入 treeifyBin()，还会真正执行树化。
+         * 若容量仍是默认的 16，就只会扩容而不树化。
+         *
+         * 在 JDK 21 下可用反射查看 table[1] 的节点类型来验证：
+         * 插入 8 个时是 HashMap.Node，插入第 9 个之后变成 HashMap.TreeNode。
          */
     }
 }
