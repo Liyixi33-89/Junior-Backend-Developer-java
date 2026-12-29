@@ -48,4 +48,4 @@
 - [x] 阶段目录已按 `learning-roadmap.md` 统一为 `00-环境与开发工具` — `08-缓存与中间件`，章节 README 标题、验收口径与里程碑引用已对齐
 - [x] 34 个 Java 源文件已拆分到子包：`domain.model` / `domain.payment` / `presentation` / `practice.{basic,oop,api,collection.{list,set,map}}`
 - [ ] `Main.java` 仅作环境验证，与各练习类的 `main()` 并存，定位待明确
-- [ ] `User.id` 为可变字段，作为 HashMap Key 时修改 id 会导致查找失败；后续需改为不可变或引入不可变 ID 类型
+- [ ] `User.id` 当前为普通字段但无公开 setter，外部无法通过常规 API 修改；后续直接设计为不可变标识（`final` 字段或不可变 ID 类型），避免未来引入 setter 后破坏 HashMap Key 语义
