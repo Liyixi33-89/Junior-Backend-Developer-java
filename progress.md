@@ -7,7 +7,7 @@
 
 - 当前阶段：02｜集合、异常与 IO（集合部分进行中）
 - 当前任务：Map 练习进行中。已完成 List、HashSet 去重（含 User 按 id 重写 equals/hashCode）、HashMap 增删改查与三种遍历、HashMap 自定义对象 Key；正在学习 HashMap 底层结构；下一步补异常处理与文件 IO，并把用户管理改造成文件持久化版本
-- 最近学习日期：2026-12-29（`HashMapObjectKeyPractice.java` 尚未提交，代码证据仅本地可见）
+- 最近学习日期：2026-12-29（`HashMapObjectKeyPractice.java` 提交 `ff19df3`）
 - 总体状态：进行中。阶段 00 已完成，阶段 01、02 练习已覆盖主要主题但尚未验收，阶段 03 以后未开始
 
 ## 阶段进度
@@ -28,7 +28,7 @@
 
 ### 2026-12-29
 - 阶段/主题：02｜集合（HashMap）
-- 完成内容：HashMap 用户增删改查与三种遍历（提交 `4698b94`）；HashMap 自定义对象 Key（本地未提交）
+- 完成内容：HashMap 用户增删改查与三种遍历（提交 `4698b94`）；HashMap 自定义对象 Key（提交 `ff19df3`）
 - 证据：`java-learning/src/main/java/com/learning/HashMapUserPractice.java`、`HashMapIterationPractice.java`、`HashMapObjectKeyPractice.java`
 - 遇到的问题：暂无记录
 - 下一步：HashMap 底层结构；异常处理与文件 IO
@@ -46,4 +46,5 @@
 - [ ] 异常处理与文件 IO 尚无练习，阶段 02 的文件持久化里程碑未达成
 - [ ] 章节目录 `01-Java基础` — `07-测试与工程化` 与路线阶段 `00`—`08` 编号不对应、且 `01-Java基础` 混入了阶段 02 的集合/异常/IO 内容；章节 README 仍为占位内容。以 `learning-roadmap.md` 阶段编号为唯一标准，待治理
 - [ ] 34 个 Java 源文件全部平铺在 `com.learning` 包，无子包分层；后续按 `app` / `domain` / `practice` 拆分
+- [ ] `Main.java` 仅作环境验证，与各练习类的 `main()` 并存，定位待明确
 - [ ] `User.id` 为可变字段，作为 HashMap Key 时修改 id 会导致查找失败；后续需改为不可变或引入不可变 ID 类型
