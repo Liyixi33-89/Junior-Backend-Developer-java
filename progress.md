@@ -21,7 +21,7 @@
 | 04 HTTP 与 Spring Boot | 未开始 | | |
 | 05 MyBatis 与后台业务 | 未开始 | | |
 | 06 登录、权限与安全基础 | 未开始 | | |
-| 07 测试与工程化交付 | 未开始 | | JUnit 5 依赖已在 `pom.xml` 中配置，但 `src/test` 下暂无测试代码 |
+| 07 测试与工程化交付 | 未开始 | | 已写首批 JUnit 5 测试（`UserTest`、`ProductTest`、`PayableTest`，共 14 个用例，`mvn test` 全绿）；阶段 07 本身尚未开始系统学习 |
 | 08 Redis 与消息队列概念 | 未开始 | | 选学/岗位相关 |
 
 ## 学习日志
@@ -42,7 +42,8 @@
 
 ## 待解决问题
 
-- [ ] 阶段 01、02 尚未验收：缺独立编码验收与测试证据，`src/test` 为空
+- [ ] 阶段 01、02 尚未验收：缺独立编码验收与测试证据
+- [x] 建立首批 JUnit 5 测试：`UserTest`、`ProductTest`、`PayableTest`（14 用例，`mvn test` 通过）
 - [ ] 异常处理与文件 IO 尚无练习，阶段 02 的文件持久化里程碑未达成
 - [x] 阶段目录已按 `learning-roadmap.md` 统一为 `00-环境与开发工具` — `08-缓存与中间件`，章节 README 标题、验收口径与里程碑引用已对齐
 - [x] 34 个 Java 源文件已拆分到子包：`domain.model` / `domain.payment` / `presentation` / `practice.{basic,oop,api,collection.{list,set,map}}`

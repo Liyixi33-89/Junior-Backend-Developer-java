@@ -81,6 +81,11 @@ java -cp target/classes com.learning.presentation.Main
 
 其他练习同理，例如 `java -cp target/classes com.learning.practice.collection.map.HashMapUserPractice`。
 
+测试约定：
+
+- 测试类命名 `XxxTest`，与源码包对应；断言覆盖正常、异常、边界三类场景。
+- 运行 `mvn clean test` 执行全部测试。
+
 ## 编号约定
 
 - 阶段编号以 `learning-roadmap.md` 为唯一标准：`00`—`08` 对应九个阶段目录。
