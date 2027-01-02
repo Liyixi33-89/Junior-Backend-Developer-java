@@ -29,7 +29,8 @@
 ├── 02-集合异常与IO/            # 对应路线阶段 02
 │   └── README.md
 ├── 03-MySQL与JDBC/            # 对应路线阶段 03
-│   └── README.md
+│   ├── README.md
+│   └── sql/                  # 建库、建表、初始化与分课 SQL
 ├── 04-HTTP与SpringBoot/       # 对应路线阶段 04
 │   └── README.md
 ├── 05-MyBatis与后台业务/       # 对应路线阶段 05
@@ -45,7 +46,7 @@
 │   └── src/main/java/com/learning/
 │       ├── domain/         # 共享模型与业务对象（model / payment）
 │       ├── presentation/   # 控制台入口与用户管理程序
-│       └── practice/       # 按知识领域划分的独立练习（basic / oop / api / collection）
+│       └── practice/       # 按知识领域划分的独立练习（含 exception / io / jdbc）
 ├── project/
 │   ├── README.md
 │   ├── requirements/
@@ -70,6 +71,8 @@
 | `practice.oop` | 面向对象练习 |
 | `practice.api` | 常用 API 练习 |
 | `practice.collection.{list,set,map}` | 集合练习，按 List / Set / Map 分开 |
+| `practice.exception` / `practice.io` | 异常处理与文件读写练习 |
+| `practice.jdbc` | MySQL 连接、参数化查询和用户 CRUD 练习 |
 
 运行单个练习（编译后直接用类名指定入口）：
 
@@ -79,7 +82,7 @@ mvn -q compile
 java -cp target/classes com.learning.presentation.Main
 ```
 
-其他练习同理，例如 `java -cp target/classes com.learning.practice.collection.map.HashMapUserPractice`。
+其他无外部运行时依赖的练习同理，例如 `java -cp target/classes com.learning.practice.collection.map.HashMapUserPractice`。JDBC 需要额外加载 MySQL 驱动，见[阶段 03 操作步骤](03-MySQL与JDBC/README.md)。
 
 测试约定：
 
@@ -92,12 +95,12 @@ java -cp target/classes com.learning.presentation.Main
 - 每个阶段目录只放该阶段内容；章节 README 标题、验收口径与里程碑引用须与路线一致。
 - `project/milestones/里程碑.md` 中的 `M0`—`M8` 与阶段 `00`—`08` 一一对应。
 
-## 当前进度（2026-12-29）
+## 当前进度
 
 - 阶段 00 环境与开发工具：已完成，`java-learning/` 为可构建的 Maven 项目（Java 17）。
-- 阶段 01 Java 语法与面向对象、阶段 02 集合部分：练习已覆盖主要主题（面向对象、常用 API、List/HashSet/HashMap、equals/hashCode、控制台用户管理），尚未验收。当前正在学习 HashMap 底层结构。
-- 阶段 02 的异常与文件 IO、阶段 03 以后：未开始。
-- 详细状态、证据与待解决问题见 `progress.md`。
+- 阶段 01、02：已有面向对象、集合、异常与文件 IO 等练习，阶段验收仍待补。
+- 当前学习：[阶段 03 MySQL 与 JDBC](03-MySQL与JDBC/README.md)，先完成分课 SQL，再练 JDBC，暂未验收。
+- 详细状态、证据与待解决问题见[学习进度](progress.md)。
 
 ## 完成标准
 
